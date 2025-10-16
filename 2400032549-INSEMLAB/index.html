@@ -1,13 +1,50 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>responsive-portfolio-layout</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="c">
+            <h1>Your Name</h1>
+            <p>KL Student | Web Dev</p>
+        </div>
+    </header>
+
+    <main class="c">
+        <section id="about">
+            <h2> About Me</h2>
+            <p>I'm a CS student at KL University, building responsive web apps.</p>
+        </section>
+
+        <section id="projects">
+            <h2> Projects</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Univ. Portal</h3>
+                    <p>Web portal with HTML, CSS, JS.</p>
+                </article>
+                <article class="card">
+                    <h3>E-Commerce</h3>
+                    <p>Team project for a mock online store.</p>
+                </article>
+                <article class="card">
+                    <h3>Task App</h3>
+                    <p>React.js task manager.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="c">
+            <p>&copy; 2025 Your Name.</p>
+        </div>
+    </footer>
+
+</body>
 </html>
